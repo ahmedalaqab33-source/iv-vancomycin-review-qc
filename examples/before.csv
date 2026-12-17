@@ -1,0 +1,3 @@
+study,arm,endpoint,window,events,total,source_locator
+trial-x,alpha,endpoint-a,visit-1,2,17,table-a
+trial-x,standard,endpoint-a,visit-1,1,18,table-b

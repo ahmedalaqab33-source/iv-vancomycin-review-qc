@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the technical companion and exact commit separately from any study."
+type: software
+title: "Clinical Precision Dosing of Intravenous Vancomycin | Review quality checks"
+authors:
+  - family-names: Alaqab
+    given-names: Ahmed
+repository-code: "https://github.com/ahmedalaqab33-source/iv-vancomycin-review-qc"
